@@ -1,0 +1,12 @@
+{
+  "name": "electron-extension-app",
+  "version": "1.0.0",
+  "description": "Minimal Electron app with Chrome extension",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "39.0.0"
+  }
+}
